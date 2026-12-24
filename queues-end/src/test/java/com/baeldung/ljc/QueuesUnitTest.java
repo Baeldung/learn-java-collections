@@ -110,9 +110,9 @@ class QueuesUnitTest {
     void givenPriorityQueue_whenUsingNaturalOrdering_thenTasksOrderedByDueDate() {
         PriorityQueue<Task> naturalOrder = new PriorityQueue<>();
 
-        naturalOrder.offer(new Task("003", "Write report", "Write quarterly report", LocalDate.of(2025, 10, 25)));
-        naturalOrder.offer(new Task("001", "Deploy application", "Deploy to production", LocalDate.of(2025, 10, 15)));
-        naturalOrder.offer(new Task("002", "Schedule meeting", "Schedule team meeting", LocalDate.of(2025, 10, 20)));
+        naturalOrder.offer(new Task("003", "Write report", "Write quarterly report", LocalDate.of(2050, 10, 25)));
+        naturalOrder.offer(new Task("001", "Deploy application", "Deploy to production", LocalDate.of(2050, 10, 15)));
+        naturalOrder.offer(new Task("002", "Schedule meeting", "Schedule team meeting", LocalDate.of(2050, 10, 20)));
 
         Task firstTask = naturalOrder.poll();
         assertEquals("001", firstTask.getCode());

@@ -16,7 +16,7 @@ class JavaCollectionsTests {
 
     @Test
     void givenContainer_whenHoldingTask_thenItemTypeIsTask() {
-        Task task = new Task("T001", "Complete Report", "Finish quarterly sales report", LocalDate.of(2025, 7, 15));
+        Task task = new Task("T001", "Complete Report", "Finish quarterly sales report", LocalDate.of(2050, 7, 15));
         Container<Task> container = new Container<>(task);
 
         assertEquals("Complete Report", container.getItem()
@@ -34,7 +34,7 @@ class JavaCollectionsTests {
     @Test
     void givenTaskListWithoutGenerics_whenRetrieving_thenNeedsCasting() {
         List list = new ArrayList();
-        list.add(new Task("T001", "Write tests", "Unit testing", LocalDate.of(2025, 7, 20)));
+        list.add(new Task("T001", "Write tests", "Unit testing", LocalDate.of(2050, 7, 20)));
         Task task = (Task) list.get(0);
 
         assertEquals("Write tests", task.getName());
@@ -43,7 +43,7 @@ class JavaCollectionsTests {
     @Test
     void givenTaskListWithGenerics_whenRetrieving_thenNoCastingNeeded() {
         List<Task> tasks = new ArrayList<>();
-        tasks.add(new Task("T002", "Review code", "Peer review", LocalDate.of(2025, 7, 22)));
+        tasks.add(new Task("T002", "Review code", "Peer review", LocalDate.of(2050, 7, 22)));
 
         Task task = tasks.get(0);
 
@@ -59,7 +59,7 @@ class JavaCollectionsTests {
     @Test
     void givenRawList_whenAddingDifferentTypes_thenRuntimeErrorLater() {
         List rawList = new ArrayList();
-        rawList.add(new Task("T003", "Deploy", "Deploy application", LocalDate.of(2025, 7, 25)));
+        rawList.add(new Task("T003", "Deploy", "Deploy application", LocalDate.of(2050, 7, 25)));
         rawList.add("Not a task"); // Allowed, but unsafe
 
         Object obj = rawList.get(1);

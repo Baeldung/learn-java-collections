@@ -19,12 +19,12 @@ import com.baeldung.ljc.domain.model.Task;
 
 class CollectionsUnitTest {
 
-    private final Task task01 = new Task("T01", "Task 01", "This is task 01", LocalDate.of(2025, 1, 1));
-    private final Task task02 = new Task("T02", "Task 02", "This is task 02", LocalDate.of(2025, 2, 1));
-    private final Task task03 = new Task("T03", "Task 03", "This is task 03", LocalDate.of(2025, 3, 1));
-    private final Task task04 = new Task("T04", "Task 04", "This is task 04", LocalDate.of(2025, 4, 1));
-    private final Task task05 = new Task("T05", "Task 05", "This is task 05", LocalDate.of(2025, 5, 1));
-    private final Task task06 = new Task("T06", "Task 06", "This is task 06", LocalDate.of(2025, 6, 1));
+    private final Task task01 = new Task("T01", "Task 01", "This is task 01", LocalDate.of(2050, 1, 1));
+    private final Task task02 = new Task("T02", "Task 02", "This is task 02", LocalDate.of(2050, 2, 1));
+    private final Task task03 = new Task("T03", "Task 03", "This is task 03", LocalDate.of(2050, 3, 1));
+    private final Task task04 = new Task("T04", "Task 04", "This is task 04", LocalDate.of(2050, 4, 1));
+    private final Task task05 = new Task("T05", "Task 05", "This is task 05", LocalDate.of(2050, 5, 1));
+    private final Task task06 = new Task("T06", "Task 06", "This is task 06", LocalDate.of(2050, 6, 1));
 
     private List<Task> taskList;
     private List<String> stringList;

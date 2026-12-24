@@ -48,10 +48,10 @@ class HashSetUnitTest {
 
     @Test
     void givenTaskEntity_whenUsingTaskAsElement_thenNewHashSetCreated() {
-        Task task1 = new Task("T001", "Complete Report", "Finish the quarterly sales report", LocalDate.of(2025, 7, 15));
-        Task task2 = new Task("T002", "Schedule Meeting", "Arrange a meeting with the client", LocalDate.of(2025, 7, 20));
-        Task task3 = new Task("T001", "Review Code", "Review the new feature's code", LocalDate.of(2025, 7, 18)); // Duplicate taskCode
-        Task task4 = new Task("T003", "Prepare Presentation", "Create slides for the project update", LocalDate.of(2025, 7, 25));
+        Task task1 = new Task("T001", "Complete Report", "Finish the quarterly sales report", LocalDate.of(2050, 7, 15));
+        Task task2 = new Task("T002", "Schedule Meeting", "Arrange a meeting with the client", LocalDate.of(2050, 7, 20));
+        Task task3 = new Task("T001", "Review Code", "Review the new feature's code", LocalDate.of(2050, 7, 18)); // Duplicate taskCode
+        Task task4 = new Task("T003", "Prepare Presentation", "Create slides for the project update", LocalDate.of(2050, 7, 25));
 
         List<Task> taskList = Arrays.asList(task1, task2, task3, task4);
         Set<Task> taskSet = new HashSet<>(taskList);

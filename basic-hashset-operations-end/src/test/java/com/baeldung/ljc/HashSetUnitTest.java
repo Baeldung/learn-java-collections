@@ -171,7 +171,7 @@ class HashSetUnitTest {
     }
 
     @Test
-    void whenMutatingElementsInSet_thenUnexceptedResult() {
+    void whenMutatingElementsInSet_thenUnexpectedResult() {
         Set<Task> myTasks = new HashSet<>();
 
         Task t01 = new Task("T01", "Task 01", "This is Task 01", null);

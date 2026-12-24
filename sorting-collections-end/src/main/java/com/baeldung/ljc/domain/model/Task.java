@@ -53,7 +53,7 @@ public class Task implements Comparable<Task> {
 
     @Override
     public String toString() {
-        return "Task [code= " + code + "name=" + name + ", description=" + description + ", dueDate=" + dueDate + "]";
+        return "Task [code= " + code + ", name=" + name + ", description=" + description + ", dueDate=" + dueDate + "]";
     }
 
     @Override

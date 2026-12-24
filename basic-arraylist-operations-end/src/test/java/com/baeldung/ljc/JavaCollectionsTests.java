@@ -64,8 +64,8 @@ class JavaCollectionsTests {
         String firstElement = myList.getFirst();
         assertEquals("A", firstElement);
 
-        String theThirdElement = myList.getLast();
-        assertEquals("E", theThirdElement);
+        String theLastElement = myList.getLast();
+        assertEquals("E", theLastElement);
     }
 
     @Test

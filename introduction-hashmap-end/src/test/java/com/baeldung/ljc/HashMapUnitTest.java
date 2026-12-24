@@ -70,9 +70,9 @@ class HashMapUnitTest {
     @Test
     void givenTaskEntity_whenUsingTaskAsValue_thenMapCreated() {
 
-        Task task1 = new Task("T001", "Complete Report", "Finish quarterly sales report", LocalDate.of(2025, 7, 15));
-        Task task2 = new Task("T002", "Schedule Meeting", "Arrange team sync-up", LocalDate.of(2025, 7, 10));
-        Task task3 = new Task("T003", "Review Code", "Review pull requests for Project X", LocalDate.of(2025, 7, 12));
+        Task task1 = new Task("T001", "Complete Report", "Finish quarterly sales report", LocalDate.of(2050, 7, 15));
+        Task task2 = new Task("T002", "Schedule Meeting", "Arrange team sync-up", LocalDate.of(2050, 7, 10));
+        Task task3 = new Task("T003", "Review Code", "Review pull requests for Project X", LocalDate.of(2050, 7, 12));
 
         Map<String, Task> taskMap = Map.ofEntries(
             Map.entry(task1.getCode(), task1),
